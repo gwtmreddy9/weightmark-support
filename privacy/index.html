@@ -9,10 +9,10 @@
 <body>
 <header><div class="wrap"><a href="../">Weightmark</a><h1>Privacy policy</h1></div></header>
 <main>
-<p class="muted">Publisher: Gowtham Reddy Ambala · Contact: <a href="mailto:support@gwtmlabs.com">support@gwtmlabs.com</a> · Effective November 12, 2026</p>
+<p class="muted">Publisher: Gowtham Reddy Ambala · Contact: <a href="mailto:support@gwtmlabs.com">support@gwtmlabs.com</a> · Effective November 19, 2026</p>
 
 <h2>What the app stores</h2>
-<p>Weightmark stores what you enter on your iPhone: your weight entries, their dates and notes; your food entries (the food, amount, meal, date, and its calories and nutrients); your profile (name, height, date of birth, goal weight, sex, activity level, pace, units); and your appearance and reminder settings. These power your history, graph, streak, goal, BMI, daily food totals, estimated daily burn and calorie target.</p>
+<p>Weightmark stores what you enter on your iPhone: your weight entries, their dates and notes; your food entries (the food, amount, meal, date, and its calories and nutrients); your profile (name, height, date of birth, goal weight, sex, activity level, pace, units); and your settings for appearance, reminders and workouts, plus any daily calorie target and macro split you choose. These power your history, graph, streak, goal, BMI, daily food totals, estimated daily burn and calorie target.</p>
 <p>The calorie estimate and target are calculated on your iPhone from your profile, food log and weight trend. Nothing about them is sent anywhere. Sex and activity level are optional and used only for this estimate.</p>
 <p>Weightmark has no account. It does not send any of this to the developer or to any server, and it has no advertising, tracking or analytics. The only data that leaves your iPhone is a barcode you look up, described below.</p>
 
@@ -22,17 +22,21 @@
 <p><strong>Camera.</strong> The camera is used only while the scanner is open, to read barcodes. Photos and video are not saved or sent.</p>
 <p>Food entries keep the nutrition values from when you logged them. Product data from Open Food Facts is available under the Open Database License.</p>
 
+<h2>Workout data</h2>
+<p>Your splits (routines), exercise names, weights, repetitions, effort ratings, set completion and workout/rest times are stored in a separate database on your iPhone. They are not sent to a server or read from Apple Health; finished workouts are written to Health only if you turn that on (see Apple Health below). You may export pending workout changes as a recovery file to a destination you choose. Discarded workouts remain in local storage but are excluded from workout history. Deleting the app removes this data from that iPhone; earlier device backups may still contain it.</p>
+
 <h2>Apple Health</h2>
 <p>Apple Health is off until you connect it in Profile. Before iOS asks for permission, the app explains what connecting does. When connected, Weightmark:</p>
 <ul>
 <li><strong>Reads your body weight</strong> from Health, and nothing else. It adds the first reading of a day as that day's weigh-in, only for days that have none. iOS may open the app in the background to do this when Health receives a new weight.</li>
 <li><strong>Saves the weigh-ins you type</strong> in Weightmark to Health as your body weight, if you allow it. Editing or deleting such a weigh-in updates or removes the copy Weightmark saved. It cannot change data saved by other apps or devices.</li>
 </ul>
-<p>Food entries are not saved to Apple Health, and Weightmark does not read food data from Health.</p>
+<p><strong>Food.</strong> Saving food to Health is a separate switch, Food under Apple Health in Profile, and is off until you turn it on. Before iOS asks for permission, the app explains what it does. When it is on, Weightmark saves the calories and nutrients of each food you log (energy, protein, carbohydrates, fat, fiber, sugar and sodium, where known) to Health, and updates or removes that copy when you change or delete the entry. Turning it off stops new saves; food already saved stays in Health. Weightmark does not read food data from Health.</p>
+<p><strong>Workouts.</strong> Saving workouts to Health is another separate switch, Workouts under Apple Health in Profile, and is off until you turn it on. Before iOS asks for permission, the app explains what it does. When it is on, each workout you finish is saved to Health as strength training with its start and end time. Exercises, sets and weights are not saved to Health. Turning it off stops new saves; workouts already saved stay in Health. Weightmark does not read workouts from Health.</p>
 <p>Weights read from Health are stored on your iPhone with your other weigh-ins. They are not sent to the developer or anyone else, are not sold, and are not used for advertising or marketing. You can disconnect in Profile at any time; weigh-ins already added stay. You control the permissions themselves in Settings &gt; Health &gt; Data Access &amp; Devices &gt; Weightmark.</p>
 
 <h2>Notifications</h2>
-<p>If you allow notifications, Weightmark can remind you on a day you haven't logged, and tell you when weigh-ins are added from Apple Health. The reminder is off until you turn it on in Profile. All of them are created on your iPhone; no notification service or server is involved.</p>
+<p>If you allow notifications, Weightmark can remind you on a day you haven't logged, tell you when weigh-ins are added from Apple Health, and tell you when a workout rest timer ends while the app is closed. The reminder is off until you turn it on in Profile. All of them are created on your iPhone; no notification service or server is involved.</p>
 
 <h2>Export and import</h2>
 <p>Export makes a CSV file of your weigh-ins on your iPhone and opens the share sheet. Where that file goes is your choice, and Weightmark does not keep track of it. Import reads a CSV file you pick and adds its weigh-ins for days that have none.</p>
